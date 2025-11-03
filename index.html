@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home page for My Dream PC Build</title>
+    <link rel="stylesheet" href="main.css" type="text/css">
+    <script defer src="JavaScript.js"></script>
+</head>
+<body>
+
+<h1><span id="title">My PC Build</span>
+</h1>
+
+
+<h2>About</h2>
+<div class="p1p2 divparent">
+    <div class="p1 divchild">
+    <p> This is a personal project page for my new <strong>PC build</strong>. I have been using a laptop as my primary computer for years now,
+        and it has served me well, but it is time for an upgrade. I have researched and selected components that will meet
+        my needs for both work and play.</p>
+    </div>
+    <div  class="p2 divchild">
+    <p> Every component was chosen for longevity, compatibility, and raw performance. I need components that are
+        capable of handling CAD software, such as Solidworks or Fusion360, and other modeling and image software like meshmixer,
+        GIMP, Blender, and Inkscape. Of course, it absolutely has to be able to game.</p>
+    </div>
+</div>
+
+<h2 class="core"><img src="images/cpu-thumbnail.png" alt="CPU Thumbnail" class="thumbnail">
+    Core Components</h2>
+<div class="side-by-side divparent">
+    <!-- List + Button -->
+    <div class="list-block">
+        <ul id="component-list" class="divchild">
+            <li>AMD Ryzen 7 7800X3D CPU</li>
+            <li>NVIDIA RTX 4070 GPU</li>
+            <li>32GB DDR5 RAM</li>
+        </ul>
+        <!-- 11. Alphabetize Button -->
+        <button onclick="alphabetizeList()">Alphabetize List</button>
+    </div>
+
+    <!-- Table + Button -->
+    <div class="table-block">
+        <table id="component-table" class="divchild">
+            <thead>
+            <tr>
+                <th>Component</th>
+                <th>Model</th>
+                <th>Price</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>CPU</td>
+                <td>Ryzen 7 7800X3D</td>
+                <td>$399</td>
+            </tr>
+            <tr>
+                <td>GPU</td>
+                <td>RTX 4070</td>
+                <td>$599</td>
+            </tr>
+            <tr>
+                <td>Motherboard</td>
+                <td>ASUS B650-Plus</td>
+                <td>$179</td>
+            </tr>
+            </tbody>
+        </table>
+        <!-- 12. Toggle Table Button -->
+        <button id="toggleTable">Toggle Table</button>
+    </div>
+</div>
+
+<!-- 9./10. Comment Section-->
+<div class="comment-section divparent">
+    <div class="inputGroup">
+    <textarea id="commentInput" placeholder="Enter your comment here..."></textarea>
+    <button class="square" id="commentBtn">Enter</button>
+    </div>
+    <div id="commentDisplay"></div>
+</div>
+<!-- 7. Image updated with hover function -->
+<img src="images/pc.png" alt="Full PC Build" width="400" class="image" id="mainImage">
+
+<p class="link">Want to build your own? Visit <a href="https://pcpartpicker.com?ref=demo">PCPartPicker</a> for compatibility checks and pricing.</p>
+<hr>
+<!-- 8. Date has been updated to change-->
+<footer>
+    <p class="hr">Author: Nate | Current Date and Time: <span id="modified"></span></p>
+</footer>
+
+</body>
+</html>

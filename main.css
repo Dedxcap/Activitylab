@@ -1,0 +1,238 @@
+:root {
+    --title: #e8c1c1;
+    --primary: #a6eac3;
+    --secondary: #9b59b6;
+    --background: #f4f4f4;
+    --text: #2c3e50;
+    --highlight: #dffce2;
+}
+
+body {
+    background-color: var(--background);
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: var(--text);
+}
+
+/* Page heading at 50 pixels */
+h1 {
+    background-color: var(--title);
+    padding: 30px;
+    font-size: 50px;
+    text-align: center;
+
+}
+
+#title {
+    display: inline-block;       /* allows movement */
+    position: relative;          /* enables transform */
+    transition: transform 0.05s linear;
+}
+
+h2 {
+    margin: 5px auto;
+    font-size: 35px;
+    background-color: var(--highlight);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Paragraphs at 25 pixels */
+p {
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+/* Paragraph styling*/
+.p1p2 {
+    text-indent: 50px;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    justify-content: center;
+
+}
+.p1 {
+    border: 4px solid var(--secondary);
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: var(--primary);
+}
+.p2 {
+    border: 6px solid var(--secondary);
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: var(--primary);
+}
+
+/*core components list and table*/
+h2.core{
+    text-align: center;
+}
+
+img.thumbnail {
+    width: 40px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+/* Side-by-side layout for list and table */
+.side-by-side {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 120px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+.list-block {
+    margin-left: 80px;
+}
+.list-block,
+.table-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    min-width: 300px;
+}
+
+/* List Styling */
+.side-by-side ul {
+    background-color: var(--primary);
+    padding: 10px;
+    list-style-type: none;
+    border: 2px solid var(--secondary);
+    width: 60%;
+    box-sizing: border-box;
+}
+.side-by-side li {
+    padding: 5px;
+    border-bottom: 1px solid var(--secondary);
+}
+.side-by-side li:last-child {
+    border-bottom: none;
+}
+
+/* Table Styling */
+.side-by-side table {
+    background-color: var(--primary);
+    border-collapse: collapse;
+    margin-top: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.side-by-side th,
+.side-by-side td {
+    border: 2px solid var(--secondary);
+    padding: 10px;
+    text-align: left;
+}
+
+/* Button Styling */
+button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: var(--secondary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/*comment button*/
+button.square {
+    border-radius: 0;
+    width: 50%;
+    align-self: center;
+}
+
+/* Comment section container */
+.comment-section {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/*Comment input and button group*/
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+/* Comment display area */
+.comment-entry {
+    margin-bottom: 10px;
+    padding: 5px;
+    font-size: 12px;
+    background-color: rgba(128, 128, 128, 0.15);
+    border-radius: 4px;
+}
+
+/* Both text box/areas styling */
+#commentInput,
+#commentDisplay {
+    width: 400px;
+    min-height: 100px;
+    max-height: 200px;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid var(--secondary);
+    border-radius: 3px;
+    background-color: var(--background);
+    overflow-wrap: break-word;
+    overflow-y: auto;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+/* Scrollbar styling */
+#commentDisplay::-webkit-scrollbar {
+    width: 8px;
+}
+#commentDisplay::-webkit-scrollbar-thumb {
+    background-color: slategray;
+    border-radius: 4px;
+}
+
+/*image*/
+.image {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+/*Link*/
+.link {
+    font-size: 15px;
+    text-align: center;
+    padding: 10px 20px;
+    margin: 0 auto;
+    width: fit-content;
+    background-color: var(--primary);
+    border-radius: 15px;
+}
+
+/* Hyperlink styling */
+a {
+    text-decoration: underline;
+    font-weight: bold;
+    color: blue;
+}
+a:visited {
+    color: mediumpurple;
+}
+
+/*footer*/
+p.hr {
+    text-align: center;
+    font-size: 15px;
+    color: var(--text);
+}
+
